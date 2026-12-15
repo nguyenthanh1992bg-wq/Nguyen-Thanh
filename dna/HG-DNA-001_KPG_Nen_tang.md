@@ -72,6 +72,8 @@ Nguồn: `source/DNA_KPG_ban_van_hanh_da_an.xlsx` (bản vận hành dự án, n
 - **KPG-034 · Cơ sở công bố** [L0]: ["Ngọc Hồi 5.000 m²", "Đồng Văn 2 3.200 m²", "Yên Mỹ 2.000 m²"]
 - **KPG-035 · Sản lượng công bố** [L0]: 1 triệu m² tem nhãn/năm; 10.000+ khách hàng (chưa rõ kỳ và định nghĩa)
 - **KPG-036 · Công nghệ** [L0]: ["flexo châu Âu", "offset cuộn", "FL3", "cán màng", "UV", "bế dập/bế lăn", "chia cuộn"]
+> **Cập nhật 14/12/2026 (Phó GĐ):** Ngọc Hồi **thuê** 5.500 m²; Hà Nam **mua** 2.000 m². Thay cho các diện tích ở KPG-033/034/061. Công ty **chỉ sản xuất tem nhãn**, phần còn lại là thương mại (xác nhận KPG-107).
+
 - **KPG-061 · Cơ sở theo hồ sơ nội bộ** [L1]: Nhà máy 1: KCN Ngọc Hồi, Hà Nội (~5.000 m², nhà máy chính, kho xuất hàng). Nhà máy 2: KCN Đồng Văn 2 (2.000 m², đang làm kho). Văn phòng: 210 Lê Trọng Tấn
 
 ## 14 Planning
