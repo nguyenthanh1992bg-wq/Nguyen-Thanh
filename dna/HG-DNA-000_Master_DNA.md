@@ -9,9 +9,9 @@ Nhãn độ tin cậy: **[XT]** đã xác thực từ nguồn công khai · **[P
 
 ## 00. Ghi chú cập nhật v1.1 (13/12/2026)
 Đã nạp thêm file KPG nội bộ (HG-DNA-001, 002). **Ưu tiên**: hồ sơ nội bộ mới nhất/CEO chốt > website > nguồn bên thứ ba. Các mục dưới đây còn **mâu thuẫn**, AI phải nêu rõ khi trích dẫn (chi tiết ở `HG-DNA_Doi_chieu_v1.0_v1.1.md`):
-- **Cơ sở sản xuất (hồ sơ thực tế, Phó GĐ xác nhận 14/12/2026):** (1) **thuê** nhà máy KCN/cụm CN Ngọc Hồi, Hà Nội, **5.500 m²**; (2) **mua** nhà máy tại Hà Nam (khu Đồng Văn 2), **2.000 m²**, hiện dùng làm kho. Tổng 7.500 m². Website công bố 3 nhà máy / 10.200 m² (kể cả Yên Mỹ 2.000 m²) **không khớp**: chưa dùng số website trong hồ sơ khách.
+- **Cơ sở sản xuất (hồ sơ thực tế, Phó GĐ xác nhận 14–15/12/2026):** (1) **thuê** xưởng tại Cụm CN vừa và nhỏ Ngọc Hồi, Hà Nội (HĐ COMA25 số 3101/2026, 5 năm từ 31/01/2026; diện tích **~5.000 m² theo hợp đồng, 5.500 m² theo Phó GĐ – chờ xác nhận**; chi tiết ở HG-DNA-006, nội bộ); (2) **mua** nhà máy tại Hà Nam (khu Đồng Văn 2), **2.000 m²**, hiện làm kho. **Cơ sở Yên Mỹ không tồn tại** (xác nhận 15/12/2026): số "3 nhà máy / 10.200 m²" trên website sai, không dùng.
 - **Phạm vi sản xuất (xác nhận 14/12/2026): công ty CHỈ SẢN XUẤT TEM NHÃN; mọi nhóm sản phẩm còn lại là THƯƠNG MẠI** (mua hoặc đặt đối tác). AI không được mô tả công ty là nhà sản xuất túi/màng PE, bao bì giấy, RFID… và không cam kết công suất sản xuất cho các nhóm đó.
-- **Chứng nhận:** Phó GĐ xác nhận 14/12/2026 các chứng nhận công bố (ISO 9001:2015, ISO 14001:2015, ISO 22000/FSSC 22000, FSC, GRS, RoHS, Disney FAMA) **là công ty được cấp thật**. Khi dùng trong hồ sơ khách vẫn phải kèm bản scan còn hiệu lực, đúng phạm vi và pháp nhân. Riêng Disney FAMA: hồ sơ nội bộ (CL-03) ghi đang cần lấy lại, cần xác nhận thời hạn hiện tại.
+- **Chứng nhận:** Phó GĐ xác nhận 14/12/2026 các chứng nhận công bố (ISO 9001:2015, ISO 14001:2015, ISO 22000/FSSC 22000, FSC, GRS, RoHS, Disney FAMA) **là công ty được cấp thật**. Khi dùng trong hồ sơ khách vẫn phải kèm bản scan còn hiệu lực, đúng phạm vi và pháp nhân. Phó GĐ xác nhận 15/12/2026 công ty **có** chứng chỉ (kể cả Disney FAMA, hồ sơ nội bộ CL-03 từng ghi đang cần lấy lại). Vẫn cần bản scan và hạn hiệu lực hiện tại.
 - Slogan chính (CEO chốt 12/12/2026): "Do it perfect the first time"; phụ: "Your packaging, our passion". Màu: #2A3781 và #ED1A39, font Open Sans Bold.
 - KPG là tên nội bộ; **Giga Pack là công ty khác, không thuộc Hoàng Gia**.
 - Không nêu tên khách hàng, chứng nhận hay cụm "số 1/tốt nhất/giá rẻ nhất/cam kết tuyệt đối" trong nội dung công khai khi chưa duyệt (KPG-091).
@@ -66,16 +66,16 @@ Tư vấn theo nhu cầu [PT]:
 | Phát triển bền vững | Vật liệu và đóng gói xanh |
 
 ## 07. Năng lực (tự công bố, chưa kiểm toán) [XT]
-02 cơ sở theo hồ sơ thực tế (Ngọc Hồi thuê 5.500 m²; Hà Nam sở hữu 2.000 m²; website công bố 03 nhà máy / 10.200 m², chưa khớp) · 185 nhân sự · 10.000+ khách hàng · tem nhãn bình quân 1.000.000 m²/năm · thành lập 2015 theo website. Cần đối chiếu dữ liệu nội bộ.
+02 cơ sở theo hồ sơ thực tế (Ngọc Hồi thuê ~5.000–5.500 m², chờ xác nhận; Hà Nam sở hữu 2.000 m²; website công bố 03 nhà máy / 10.200 m², chưa khớp) · 185 nhân sự · 10.000+ khách hàng · tem nhãn bình quân 1.000.000 m²/năm · thành lập 2015 theo website. Cần đối chiếu dữ liệu nội bộ.
 
 ## 08. Cơ sở sản xuất
 **Theo hồ sơ thực tế (ưu tiên) [A – xác nhận 14/12/2026]:**
 | Cơ sở | Địa điểm | Diện tích | Quyền sử dụng | Chức năng |
 |---|---|---|---|---|
-| Nhà máy Ngọc Hồi | KCN/cụm CN Ngọc Hồi, Thanh Trì, Hà Nội | 5.500 m² | Thuê | Nhà máy chính (sản xuất tem nhãn), kho xuất hàng |
+| Nhà máy Ngọc Hồi | Lô 3-CN5, Cụm CN vừa và nhỏ Ngọc Hồi, Hà Nội | ~5.000 m² theo hợp đồng (3.000 xưởng + 2.000 sân bãi); 5.500 m² theo Phó GĐ | Thuê (COMA25, 5 năm từ 31/01/2026, gia hạn tối đa 2 lần × 5 năm) | Nhà máy chính (sản xuất tem nhãn), kho xuất hàng |
 | Cơ sở Hà Nam | Hà Nam (khu Đồng Văn 2, Duy Tiên) | 2.000 m² | Mua | Đang làm kho |
 
-**Website công bố [B – không khớp, chờ cập nhật]:** Hoàng Gia Printing (Ngọc Hồi, 5.000 m²), Hoàng Gia Packing (Đồng Văn 2, 3.200 m²), Hoàng Gia Plastic (Yên Mỹ, 2.000 m²). Chưa rõ Yên Mỹ còn tồn tại hay không. Hạn và điều khoản hợp đồng thuê Ngọc Hồi: **[CẦN BỔ SUNG]**. Văn phòng giao dịch: 210 Lê Trọng Tấn.
+**Website công bố [B – không khớp, chờ cập nhật]:** Hoàng Gia Printing (Ngọc Hồi, 5.000 m²), Hoàng Gia Packing (Đồng Văn 2, 3.200 m²), Hoàng Gia Plastic (Yên Mỹ, 2.000 m²). **Yên Mỹ không tồn tại** (xác nhận 15/12/2026). Điều khoản thuê Ngọc Hồi: xem HG-DNA-006 (nội bộ, tài chính). Văn phòng giao dịch: 210 Lê Trọng Tấn.
 
 Địa bàn phục vụ (Hà Nội, Hải Phòng, Thái Nguyên, Bắc Ninh, miền Bắc) ≠ chi nhánh pháp nhân.
 
